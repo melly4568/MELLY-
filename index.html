@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#071225">
+  <meta name="description" content="MELLY SYSTEMATIC WIZARD — ask MELLY AI, discover stories, and find helpful ideas.">
+  <title>MELLY SYSTEMATIC WIZARD</title>
+  <link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="#home"><span class="brand-mark">M</span><span>MELLY <small>SYSTEMATIC WIZARD</small></span></a>
+    <nav><a href="#melly-ai">MELLY AI</a><a href="#stories">Stories</a><a href="#founder">Founder</a></nav>
+    <a class="nav-cta" href="#melly-ai">Ask AI <span>↗</span></a>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="hero-copy">
+        <div class="eyebrow"><span class="pulse"></span> IDEAS • KNOWLEDGE • COMMUNITY</div>
+        <h1>Curiosity has<br><em>a new home.</em></h1>
+        <p>Ask questions. Discover interesting stories. Learn something new. Welcome to a place built to make knowledge and helpful ideas easier to reach.</p>
+        <div class="hero-actions"><a class="primary-btn" href="#melly-ai">Chat with MELLY AI <span>→</span></a><a class="quiet-link" href="#stories">Explore the platform</a></div>
+        <div class="hero-note"><span>✦</span> Built to help people learn, share and grow.</div>
+      </div>
+      <div class="hero-art" aria-label="MELLY AI assistant graphic">
+        <div class="orbit orbit-one"></div><div class="orbit orbit-two"></div>
+        <div class="ai-core"><div class="core-spark">✦</div><b>M</b><span>MELLY AI</span></div>
+        <div class="float-card card-top"><span class="mini-icon">✧</span><span>Ask anything</span></div>
+        <div class="float-card card-bottom"><span class="status-dot"></span><span>Ready to help you learn</span></div>
+        <div class="tiny-star star-a">✦</div><div class="tiny-star star-b">✧</div>
+      </div>
+    </section>
+
+    <section class="section ai-section" id="melly-ai">
+      <div class="section-heading">
+        <div><div class="eyebrow">YOUR AI COMPANION</div><h2>Meet <em>MELLY AI.</em></h2></div>
+        <p>Ask about technology, school, business, everyday life and more. Start with a question below.</p>
+      </div>
+      <div class="chat-shell">
+        <div class="chat-head"><div class="bot-avatar">✦</div><div><b>MELLY AI</b><small><span class="status-dot"></span> Your helpful AI assistant</small></div><span class="secure-label">AI CHAT</span></div>
+        <div class="chat-messages" id="chatMessages" aria-live="polite">
+          <div class="message assistant"><span class="message-label">MELLY AI</span>Hello! 👋 I'm MELLY AI. What would you like to learn or talk about today?</div>
+        </div>
+        <form id="chatForm" class="chat-form">
+          <label class="sr-only" for="userPrompt">Your question</label>
+          <textarea id="userPrompt" rows="1" maxlength="4000" placeholder="Ask MELLY AI anything..." required></textarea>
+          <button id="sendBtn" type="submit" aria-label="Send message">↑</button>
+        </form>
+        <div class="chat-foot"><span>Be curious. Ask anything.</span><span>AI can make mistakes. Check important information.</span></div>
+      </div>
+      <div class="suggestions"><button type="button">How do I protect my laptop?</button><button type="button">Give me a business idea</button><button type="button">Teach me something interesting</button></div>
+    </section>
+
+    <section class="section feature-section" id="stories">
+      <div class="eyebrow">MORE THAN ANSWERS</div><h2>Stories worth <em>sharing.</em></h2>
+      <p class="section-intro">A place for interesting experiences, surprising discoveries and useful life lessons. Community story publishing is coming in the next build.</p>
+      <div class="feature-grid">
+        <article class="feature-card"><span class="feature-icon">✧</span><h3>Unbelievable Stories</h3><p>Explore remarkable experiences and stories from different people.</p></article>
+        <article class="feature-card"><span class="feature-icon">⌁</span><h3>Hidden Truths</h3><p>Think deeper, question claims and discover new perspectives.</p></article>
+        <article class="feature-card"><span class="feature-icon">♡</span><h3>Help & Support</h3><p>Share helpful ideas and encourage people in the community.</p></article>
+      </div>
+      <div class="moderation-note"><span>🛡</span><span><b>Community promise</b><br>Stories will be reviewed by the site owner before they appear publicly.</span></div>
+    </section>
+
+    <section class="founder-section" id="founder">
+      <div class="founder-photo-wrap"><img src="/images/founder.jpg" alt="Founder of MELLY SYSTEMATIC WIZARD"></div>
+      <div class="founder-copy"><div class="eyebrow">THE PERSON BEHIND THE VISION</div><h2>Meet the <em>Founder.</em></h2><h3>CHAMPION MIGHTY</h3><p>Welcome to MELLY SYSTEMATIC WIZARD — a growing platform built around curiosity, technology, helpful knowledge and community.</p><div class="founder-sign">MELLY SYSTEMATIC WIZARD <span>✦</span></div></div>
+    </section>
+
+    <section class="closing-cta"><div class="eyebrow">YOUR NEXT QUESTION STARTS HERE</div><h2>Think big. Ask <em>MELLY AI.</em></h2><a class="primary-btn" href="#melly-ai">Start a conversation <span>→</span></a></section>
+  </main>
+  <footer><a class="brand" href="#home"><span class="brand-mark">M</span><span>MELLY <small>SYSTEMATIC WIZARD</small></span></a><span>© <span id="year"></span> MELLY SYSTEMATIC WIZARD. Built for curious minds.</span><a href="#home">Back to top ↑</a></footer>
+  <script src="/app.js"></script>
+</body>
+</html>
